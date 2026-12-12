@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>TransactionProcessor.Domain</RootNamespace>
+    <AssemblyName>TransactionProcessor.Domain</AssemblyName>
+  </PropertyGroup>
+</Project>

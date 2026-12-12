@@ -1,0 +1,8 @@
+[
+  { "TransactionId": "TXN-2002", "RequestId": "REQ-2", "AccountId": "ACC-201", "Type": "DEBIT", "Amount": 40, "Currency": "USD", "SequenceNumber": 2, "EventTime": "2026-01-01T00:00:02Z" },
+  { "TransactionId": "TXN-2001", "RequestId": "REQ-1", "AccountId": "ACC-201", "Type": "CREDIT", "Amount": 100, "Currency": "USD", "SequenceNumber": 1, "EventTime": "2026-01-01T00:00:01Z" },
+  { "TransactionId": "TXN-2002", "RequestId": "REQ-2-DUP", "AccountId": "ACC-201", "Type": "DEBIT", "Amount": 40, "Currency": "USD", "SequenceNumber": 2, "EventTime": "2026-01-01T00:00:03Z" },
+  { "TransactionId": "TXN-2003", "RequestId": "REQ-3", "AccountId": "ACC-201", "Type": "CREDIT", "Amount": 25, "Currency": "USD", "SequenceNumber": 3, "EventTime": "2026-01-01T00:00:04Z" },
+  { "TransactionId": "TXN-2004", "RequestId": "REQ-4", "AccountId": "ACC-202", "Type": "DEBIT", "Amount": -10, "Currency": "USD", "SequenceNumber": 4, "EventTime": "2026-01-01T00:00:05Z" },
+  { "TransactionId": "TXN-2005", "RequestId": "REQ-5", "AccountId": "ACC-203", "Type": "CREDIT", "Amount": 500, "Currency": "USD", "SequenceNumber": 5, "EventTime": "2026-01-01T00:00:06Z" }
+]
